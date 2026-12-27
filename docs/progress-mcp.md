@@ -6,7 +6,7 @@ step. Newest state first, then the steps in the order they were done.
 Numbers are from Linux with Qt 5.15 and Qt 6.10. Unless a step says otherwise, timings use software OpenGL
 under a virtual display. Windows, macOS and Qt 5.9 have never been built.
 
-## Where it stands (2026-12-27, 07:50)
+## Where it stands (2026-12-27, 13:02, master at 8a27f3e5)
 
 | Part | State |
 |---|---|
@@ -15,11 +15,13 @@ under a virtual display. Windows, macOS and Qt 5.9 have never been built.
 | Renderer for large models | done, reviewed, fixed |
 | Phase 3, package A: building aids | done, reviewed, fixed |
 | Phase 3, package B: exchange and parts | done as far as it needs no data of Rebrickable (commits 1 to 11 of the design), reviewed, fixed |
-| Phase 3, package C: instruction maker | stage 1 (steps) done and reviewed; stage 2 (pages, window, PDF and pictures, MCP tools) done, reviewed, fixed; stage 3 (callouts, movable items) done, not reviewed yet |
-| Phase 3, package D: render and part designer | the old render dialogs and the scene for POV-Ray are repaired, not reviewed yet; decorating parts: done, not reviewed yet; a renderer in LeoCAD waits for a decision |
+| Phase 3, package C: instruction maker | stage 1 (steps) done and reviewed; stage 2 (pages, window, PDF and pictures, MCP tools) done, reviewed, fixed; stage 3 (callouts, movable items) done, with fixes after 4317b3d not reviewed yet; stage 4 (arrows, cover page, styles, non-modal window) left out until someone asks |
+| Phase 3, package D: render and part designer | repair of the old render dialogs and of the scene for POV-Ray done, not reviewed yet; decorating parts (window and MCP) done, not reviewed yet; a renderer in LeoCAD waits for a decision |
 
 Last full test run (movable items in the instructions, 4317b3d5): unit 278 passed; integration 1340 offscreen (113 skipped) and 1442 native (11 skipped); process test 22 of 22; tool scripts 22 of 22; Qt 5 and Qt 6 alike. The 11 need the full
 parts library, the sample files, the PDF programs or folders for POV-Ray scenes, and all but the one for POV-Ray passed with these in both Qt versions.
+
+**No full test run has been recorded since 4317b3d5.** Since then 27 commits came in on 2026-12-27: 21 up to db628ea (the fixes of the review, the POV-Ray scene, the MCP reads during dialogs, undo of the properties), and 6 from 2b14421 to 8a27f3e (warnings for instruction lines that make no sense, moved items kept off the page number, a focused field no longer stops MCP clients, a longer wait for a mouse button held over the window, real programs started only on Windows, the Blender model folder removed). These have a commit message but no entry in the steps below yet, and they need a test run before the table can say "done".
 
 ### Waiting for the user
 
