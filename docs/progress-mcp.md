@@ -927,3 +927,14 @@ New tests: `--mcp` without Python and together with the options of ours (`Comman
 Tests on 46030341, Qt 5 and Qt 6 alike: unit 294; integration 1814 offscreen (197 skipped) and 2009 native (2 skipped); process test 27 of 27; tool scripts 25 of 25; window tests 8 of 8. The rename alone, on f9e75814: 294, 1812, 2007, 26, 25 and 8.
 
 **Not tried**: a build with Python, upstream's server itself and its tests (`tests/python_mcp.py`, `tests/python_bindings.py`), Windows and macOS.
+
+### 27. Draft pull request to upstream — 2026-12-29
+
+The user decided to stop adding features and to ask upstream now, because upstream changes every day.
+
+- Branch `upstream-pr` on the fork: `master` at a2de0097 plus one commit (e619d404) that removes the notes of the fork (`docs/plan-mcp.md`, this file, `.mcp.json`, the three `tools/mcp/bench-*.json` files) and adjusts `docs/mcp.md` and `tools/mcp/README.md`. `master` keeps these files.
+- Draft pull request: <https://github.com/leozide/leocad/pull/1091>, from `upstream-pr` to `master` of upstream. 268 files, +82,353 / -4,283, 305 commits, no conflicts at the time it was opened.
+- Its text asks the maintainer three questions: what to do with two MCP servers (his `--mcp` and ours), whether the additions to the file format are accepted, and which parts he would look at in which order. It says what was not verified and which of his rules the code doesn't follow yet.
+- The list of upstream bugs (step 19) is only mentioned there, not copied, because one of them is not fixed upstream.
+
+Next: wait for the maintainer's answer. New work goes to `master`; `upstream-pr` only gets merges of upstream and what the maintainer asks for.
